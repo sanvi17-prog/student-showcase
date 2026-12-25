@@ -1,0 +1,103 @@
+.app {
+  min-height: 100vh;
+  padding: 40px 8%;
+  background: #f4f6fb;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.header h1 {
+  font-size: 36px;
+  color: #25345c;
+  margin-bottom: 10px;
+}
+
+.header p {
+  color: #777;
+  font-size: 16px;
+}
+
+.student-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.student-card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease;
+}
+
+.student-card:hover {
+  transform: translateY(-5px);
+}
+
+.avatar {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  background: #dce5ff;
+  color: #354b91;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  font-weight: bold;
+  margin: 0 auto 15px;
+}
+
+.student-card h2 {
+  color: #25345c;
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+.student-card p {
+  color: #777;
+  margin: 8px 0;
+}
+
+.student-card .course {
+  color: #526bc2;
+  font-weight: 600;
+}
+
+.student-card .email {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 768px) {
+  .student-list {
+    grid-template-columns: 1fr;
+  }
+}
+.student-info {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+}
+
+.student-info .about {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.student-info h4 {
+  color: #354b91;
+  margin: 12px 0 8px;
+  font-size: 15px;
+}
+
+.student-info p {
+  font-size: 13px;
+  line-height: 1.6;
+}
