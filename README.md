@@ -1,40 +1,16 @@
-# Student Showcase 🎓
+# React + Vite
 
-A simple and responsive student showcase application built using React.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## Features
-- Displays student profiles.
-- Shows student details, skills and interests.
-- Reusable React components.
-- Dynamic rendering using JavaScript `map()`.
-- Props for passing student information.
-- Responsive card layout.
+Currently, two official plugins are available:
 
-## Technologies Used
-- React.js
-- JavaScript
-- CSS
-- Vite
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## Components
-- **App:** Main application component.
-- **Header:** Displays the page heading.
-- **StudentList:** Renders the list of students.
-- **StudentCard:** Displays individual student profiles.
+## React Compiler
 
-## Installation and Setup
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-1. Clone this repository.
-2. Install dependencies:
+## Expanding the ESLint configuration
 
-   `npm install`
-
-3. Start the development server:
-
-   `npm run dev`
-
-4. Open the localhost URL shown in your terminal.
-
-## Author
-
-Sanvi Mhatre
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
