@@ -1,16 +1,72 @@
-# React + Vite
+# Student Showcase 🎓
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive student showcase application built using React. It displays student profiles with their academic details, skills, interests, and introductions.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Displays multiple student profiles.
+- Shows student details, skills, and interests.
+- Reusable React components.
+- Dynamic rendering using JavaScript `map()`.
+- Props for passing student information.
+- Responsive card layout.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- CSS
+- Vite
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+src/
+├── components/
+│   ├── Header.jsx
+│   ├── StudentCard.jsx
+│   └── StudentList.jsx
+├── App.jsx
+├── App.css
+└── index.css
+```
+
+## Components
+
+- **App:** Main application component containing student data.
+- **Header:** Displays the page heading.
+- **StudentList:** Renders the list of students.
+- **StudentCard:** Displays an individual student's profile using props.
+
+## Installation and Setup
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/sanvi17-prog/student-showcase.git
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd student-showcase
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the localhost URL displayed in your terminal.
+
+## Author
+
+**Sanvi Mhatre**
+
