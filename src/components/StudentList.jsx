@@ -1,3 +1,10 @@
+/**
+ * Displays a list of student profiles.
+ *
+ * @param {Object} props
+ * @param {Array<Object>} props.students - Array of student details
+ */
+
 import StudentCard from "./StudentCard";
 
 function StudentList({ students }) {

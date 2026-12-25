@@ -1,3 +1,27 @@
+/**
+ * Displays an individual student's profile.
+ *
+ * @param {Object} props
+ * @param {string} props.name - Student's name
+ * @param {string} props.course - Student's course
+ * @param {string} props.year - Student's academic year
+ * @param {string} props.email - Student's email
+ * @param {string[]} props.skills - Student's skills
+ * @param {string[]} props.interests - Student's interests
+ * @param {string} props.about - Student's introduction
+ */
+function StudentCard({
+  name,
+  course,
+  year,
+  email,
+  skills,
+  interests,
+  about,
+}) {
+  // Your existing JSX
+}
+
 function StudentCard({
   name,
   course,
